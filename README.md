@@ -2,6 +2,25 @@
 
 Files the Planto Meet desktop app downloads. Nothing private is kept here.
 
+## Planto Meet app — latest: 1.2.2
+
+Release [`v1.2.2`](https://github.com/PlantoOS/planto-meet-releases/releases/tag/v1.2.2)
+
+| Computer | File | SHA-256 |
+|---|---|---|
+| Mac (Apple chip: M1–M4) | `Planto.Meet_1.2.2_aarch64.dmg` | `678a9ae5dc11e8c8b344fcd0a54d17f08bbe7bf870d91017b78cc036ea2e9f4b` |
+| Windows 10/11 (64-bit) | `Planto.Meet_1.2.2_x64-setup.exe` | `3cb3800918ab42e9aa7988cf8ef17b9a7b04d538377e1cd34a3ad2051938a258` |
+
+Installing:
+- **Mac:** open the .dmg, drag Planto Meet to Applications. The first time, right-click the app → Open
+  (the app is not yet signed with an Apple certificate). Allow Microphone, Screen & System Audio
+  Recording and Accessibility when asked.
+- **Windows:** run the setup file. If Windows SmartScreen warns, click "More info" → "Run anyway".
+  Setup asks for administrator permission once, to add the Planto Meet Helper to Chrome.
+- **Names from Google Meet:** the Planto Meet Helper (Chrome extension) adds names to transcripts.
+  On Windows the installer adds it; on Mac the app offers it once. It goes live when the Chrome Web
+  Store approves it. Without it, names still come from reading the Meet window.
+
 ## Speech model: Trelis Tara (Hindi and Hinglish)
 
 Release [`models-1`](https://github.com/PlantoOS/planto-meet-releases/releases/tag/models-1) → `ggml-hinglish-tara-q5_0.bin`
