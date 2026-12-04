@@ -2,14 +2,14 @@
 
 Files the Planto Meet desktop app downloads. Nothing private is kept here.
 
-## Planto Meet app — latest: 1.2.2
+## Planto Meet app — latest: 1.2.3
 
-Release [`v1.2.2`](https://github.com/PlantoOS/planto-meet-releases/releases/tag/v1.2.2)
+Release [`v1.2.3`](https://github.com/Planto-AI/planto-meet-releases/releases/tag/v1.2.3)
 
 | Computer | File | SHA-256 |
 |---|---|---|
-| Mac (Apple chip: M1–M4) | `Planto.Meet_1.2.2_aarch64.dmg` | `678a9ae5dc11e8c8b344fcd0a54d17f08bbe7bf870d91017b78cc036ea2e9f4b` |
-| Windows 10/11 (64-bit) | `Planto.Meet_1.2.2_x64-setup.exe` | `3cb3800918ab42e9aa7988cf8ef17b9a7b04d538377e1cd34a3ad2051938a258` |
+| Mac (Apple chip: M1–M4) | `Planto.Meet_1.2.3_aarch64.dmg` | `1d19e982a77d533f2e73ce6fae8387f1a6e79c9c572388b95dc87843139ae32c` |
+| Windows 10/11 (64-bit) | `Planto.Meet_1.2.3_x64-setup.exe` | `75f65a48098d00ea4603b74477b29912aeed14f148d2219f4fad46126316de5e` |
 
 Installing:
 - **Mac:** open the .dmg, drag Planto Meet to Applications. The first time, right-click the app → Open
@@ -17,13 +17,14 @@ Installing:
   Recording and Accessibility when asked.
 - **Windows:** run the setup file. If Windows SmartScreen warns, click "More info" → "Run anyway".
   Setup asks for administrator permission once, to add the Planto Meet Helper to Chrome.
+- **Updates:** from 1.2.3 the app updates itself when no call is running. On 1.2.2, click the Planto Meet
+  icon near the clock and choose the update check, or install this file over the old one.
 - **Names from Google Meet:** the Planto Meet Helper (Chrome extension) adds names to transcripts.
-  On Windows the installer adds it; on Mac the app offers it once. It goes live when the Chrome Web
-  Store approves it. Without it, names still come from reading the Meet window.
+  On Windows the installer adds it; on Mac the app offers it once. It is live on the Chrome Web Store. Without it, names still come from reading the Meet window.
 
 ## Speech model: Trelis Tara (Hindi and Hinglish)
 
-Release [`models-1`](https://github.com/PlantoOS/planto-meet-releases/releases/tag/models-1) → `ggml-hinglish-tara-q5_0.bin`
+Release [`models-1`](https://github.com/Planto-AI/planto-meet-releases/releases/tag/models-1) → `ggml-hinglish-tara-q5_0.bin`
 
 | | |
 |---|---|
